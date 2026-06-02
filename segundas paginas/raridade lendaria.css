@@ -1,0 +1,270 @@
+body {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(45deg, #ecb2fa, #5252d4);
+    background-size: 400% 400%;
+    animation: led_efeito 7s ease infinite;
+}
+
+@keyframes led_efeito {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+header {
+    background-color:rgb(140, 66, 169);
+    border-radius: 4cap;
+    justify-content: space-between;
+}
+header {
+  display: flex;
+  align-items: center;
+}
+
+header .left,
+header .center,
+header .right {
+  flex: 1;
+}
+
+header .center {
+  text-align: center;
+}
+
+header .right {
+  text-align: right;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 64px;
+}
+.bomb {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #1e004b;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #1e004b;
+  background: #0b55bc;
+}
+
+.bomb:hover {
+  background: #04189d;
+  color: #fff;
+}
+.wasabi{
+    background-color:rgb(140, 66, 169);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10px auto;
+    max-width: 1000px;
+}
+
+.header {
+    background-color:rgb(140, 66, 169);
+}
+.pirce{
+    background-color:rgb(140, 66, 169);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10px auto;
+    max-width: 1000px;
+}
+.torna {
+  display: inline-block;
+  text-align: center;
+  margin: 10px;
+}
+
+.torna img {
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.torna a {
+  display: block;
+}
+.flecha {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.flecha img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.flecha a {
+    display: block;
+}
+.balão {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.balão img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.balão a {
+    display: block;
+}
+.lançador {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.lançador img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.lançador a {
+    display: block;
+}
+.cavaleiro {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.cavaleiro img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.cavaleiro a {
+    display: block;
+}
+.bola_de_fogo {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.bola_de_fogo img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.bola_de_fogo a {
+    display: block;
+}
+.espirito_eletrico {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.espirito_eletrico img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.espirito_eletrico a {
+    display: block;
+}
+.bola_de_neve {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.bola_de_neve img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.bola_de_neve a {
+    display: block;
+}
+.cemitério {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.cemitério img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.cemitério a {
+    display: block;
+}
+.espirito_de_gelo {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.espirito_de_gelo img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.espirito_de_gelo a {
+    display: block;
+}
+.mineiro {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.mineiro img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.mineiro a {
+    display: block;
+}
+.esqueletos {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.esqueletos img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.esqueletos a {
+    display: block;
+}
+.tesla {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.tesla img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.tesla a {
+    display: block;
+}
+.tronco {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.tronco img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.tronco a {
+    display: block;
+}
+.zap {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.zap img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.zap a {
+    display: block;
+}
+.shelly {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+.shelly img {
+    display: block;
+    margin: 0 auto 8px;
+}
+.shelly a {
+    display: block;
+}
